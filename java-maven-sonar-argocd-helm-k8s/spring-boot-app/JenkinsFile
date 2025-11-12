@@ -9,7 +9,7 @@ pipeline {
     stage('Checkout') {
       steps {
         sh 'echo passed'
-        //git branch: 'main', url: 'https://github.com/sushanthreddych/jenkins-java-end-to-end-CICD-pipeline.git'
+        git branch: 'main', url: 'https://github.com/sushanthreddych/jenkins-java-end-to-end-CICD-pipeline.git'
       }
     }
     stage('Build and Test') {
